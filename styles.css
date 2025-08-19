@@ -1,0 +1,329 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+
+}
+.header-container{
+    display: flex;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    gap: 8px;
+    padding: 10px 40px; 
+    align-items: center;
+  
+  
+    }
+.logo{
+    width: 180px;
+}
+.header-container  a{
+    color: #555;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+
+.header-bar{
+    width: clamp(140px, 100%, 280px);
+    display: flex;
+    justify-content: space-between;
+}
+.space-logo{
+ flex-grow: 1;
+ 
+ 
+}
+
+
+
+/* Main Container */
+.main-container{
+    background: url(./abc.jpg);
+    height: calc(100vh - 70px);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.main-head{
+    width: 390px;
+    font-size: 32px;
+    text-align: center;
+    color: white;
+}
+.main-one{
+    color: white;
+    font-size: 15px;
+    text-align: center;
+    width: clamp(350px, 100%, 600px);
+
+}  
+
+.main-btn{
+    padding: 12px 40px;
+
+}
+.main-heading{
+text-align: center;
+margin: auto;
+padding-top: 20px;
+padding-bottom: 20px;
+
+}
+.flex{
+    display: flex;
+    
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 10px;
+    
+    
+
+}
+.flex-one{
+    width:350px;
+    overflow: hidden;
+}
+.disconer-img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+.discover-bar{
+    display: flex;
+        gap: 5px;
+        align-items: center;
+    padding: 4px 0;        
+
+}
+.tag{
+    width: 20px;
+}
+.discover-bg{
+    display: flex;
+    background-color: gray;
+    padding: 5px;
+    align-items: center;
+    gap: 15px;
+    border-radius: 5px;
+    
+}
+.disney-img{
+    height: 220px;
+    width: 100%;
+    object-fit: cover;
+}
+.tag-1{
+    width: 20px;
+}
+.bgn{
+    display: flex;
+}
+.disc{
+    display: flex;
+    background-color: gray;
+    padding: 5px;
+    gap: 15px;
+    border-radius: 5px;
+    align-items: center;
+}
+.discover-img{
+    width: 100%;
+    object-fit: cover;
+    height: 220px;
+}
+.img{
+    display: flex;
+}
+.img-1{
+    width: 20px;
+}
+.pics{
+    display: flex;
+    background-color: gray;
+    padding: 5px;
+    
+}
+.clip-mine{
+    margin-top: 50px;
+    text-align: center;
+}
+.text{
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 20px;
+    
+}
+.word{
+    width: clamp(300px, 100%, 350px);
+    text-align: center;
+}
+.word-1{
+    width: 100%;
+    height: 140px;
+}
+
+.box{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    column-gap: 10px;
+    row-gap: 20px;
+    padding: 0 10px;
+}
+
+
+.head{
+    text-align: center;
+    font-size: 30px;
+    margin-top: 30px;
+}
+.work-1{
+    width: 160px;
+
+}
+.work{
+    
+    display: flex;
+    align-items: center;
+    
+    width: clamp(300px, 100%, 750px);
+    gap: 15px;
+}
+.fix{
+    display: flex;
+    flex-direction: column;
+}
+.explain{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        padding: 0 20px;
+}
+
+.colection{
+    text-align: center;
+    font-size: 30px;
+    margin-top: 30px;
+}
+ .picture{
+    display: flex;
+    justify-content: space-around;
+    
+    
+ }
+ .size-img{
+    width:clamp(300px, 100% ,450px);
+    height: 150px;
+    
+ }
+
+ .use-clip{
+    font-size:30px;
+    padding: 30px;
+    text-align: center;
+ }
+ .using{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 60px;
+    flex-direction: row;
+padding: 40px;
+
+ }
+ .dot{
+    width: 320px;
+    height: 160px;
+ }
+ .color{
+    background-color: gainsboro;
+ }
+ .like{
+    text-align: center;
+    font-size:30px ;
+ }
+ .form{
+    text-align: center;
+    font-size: 30px;
+ }
+
+
+
+ .you-tube{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    
+    
+ }
+ .hamid{
+    width:200px;
+    object-fit: cover;
+ }
+
+
+
+ .button{
+    display: flex;
+    justify-content: center;
+      
+ }
+ .B{
+    width: 60px;
+    height:40px ;
+    background-color: blueviolet;
+ }
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+ @media (width < 650px) {
+    .header-container{
+        display: none;
+    }
+    .main-container{
+        margin-top: 40px;
+    }
+ }
+  @media (width >= 650px) {
+    .sidebar-header{
+        display: none;
+    }
+     .main-heading{
+    width: 450px;
+ }
+ }
+
+ @media( width <= 600px){
+    .work{
+        flex-direction: column;
+        text-align: center;
+    }
+    .picture{
+        flex-direction: column;
+        gap: 40px;
+        align-items: center;
+        
+    }
+    
+ }
